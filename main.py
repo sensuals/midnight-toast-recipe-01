@@ -8,8 +8,8 @@ ENTRY = (
     "Melt the butter in a small pan over medium heat, stir in the miso "
     "and brown sugar until glossy. Slice the banana into thick coins, lay "
     "them in the pan, and cook 1 minute per side until the edges turn "
-    "amber and sticky. Spoon the warm banana over the toast and pour the "
-    "bubbling caramel on top. Eat at once: crackling crust, soft banana, "
+    "amber and sticky. Spoon the banana over the toast and pour the "
+    "bubbling caramel on top. Eat now: crackling crust, soft banana, "
     "deep umami caramel."
 )
 
