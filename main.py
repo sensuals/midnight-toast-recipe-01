@@ -1,16 +1,16 @@
 import os
 
 ENTRY = (
-    "Midnight Miso-Caramel Banana Toast. One thick slice of white bread. "
-    "Four pantry staples: 1) 1 tablespoon butter, 2) 1 teaspoon white "
-    "miso, 3) 1 ripe banana, 4) 2 teaspoons brown sugar. "
-    "Toast the bread until deep golden and crisp. "
-    "Melt the butter in a small pan over medium heat, stir in the miso "
-    "and brown sugar until glossy. Slice the banana into thick coins, lay "
-    "them in the pan, and cook 1 minute per side until the edges turn "
-    "amber and sticky. Spoon the banana over the toast and pour the "
-    "bubbling caramel on top. Eat now: crackling crust, soft banana, "
-    "deep umami caramel."
+    "Midnight Chocolate-Coffee Banana Toast. One thick slice of white "
+    "bread. Four pantry staples: 1) 2 tablespoons chocolate-hazelnut "
+    "spread, 2) 1 ripe banana, 3) 1/4 teaspoon instant coffee, 4) a "
+    "pinch of flaky salt. Toast the bread until golden and crisp. "
+    "Spread the chocolate-hazelnut thick while hot so it turns "
+    "glossy. Slice the banana into coins, lay them in overlapping "
+    "rows, and press gently. Dust the coffee over the top and finish "
+    "with the flaky salt. Eat at once: crackling toast, molten "
+    "chocolate, sweet banana, and a dark coffee edge that deepens "
+    "the chocolate."
 )
 
 
