@@ -1,16 +1,17 @@
 import os
 
+# One slice of brioche plus exactly four numbered pantry staples.
 ENTRY = (
-    "Midnight Chocolate-Coffee Banana Toast. One thick slice of white "
-    "bread. Four pantry staples: 1) 2 tablespoons chocolate-hazelnut "
-    "spread, 2) 1 ripe banana, 3) 1/4 teaspoon instant coffee, 4) a "
-    "pinch of flaky salt. Toast the bread until golden and crisp. "
-    "Spread the chocolate-hazelnut thick while hot so it turns "
-    "glossy. Slice the banana into coins, lay them in overlapping "
-    "rows, and press gently. Dust the coffee over the top and finish "
-    "with the flaky salt. Eat at once: crackling toast, molten "
-    "chocolate, sweet banana, and a dark coffee edge that deepens "
-    "the chocolate."
+    "Midnight Brown-Butter Cookie Toast. One thick slice of brioche. "
+    "Pantry staples (4): 1) 1 tbsp butter, 2) 2 tsp brown sugar, "
+    "3) 1 tbsp dark chocolate chips, 4) a pinch of flaky salt. "
+    "Toast the brioche golden, crisp at the edges, soft inside; "
+    "rest 20 seconds. Melt the butter in a pan on low heat until "
+    "foaming and nutty, stir in the sugar, and bubble 1 minute "
+    "until amber and toffee-scented. Spoon edge to edge over the "
+    "toast, scatter the chips and salt at once, and rest 1 minute. "
+    "Eat at once: glassy brown-butter shell crackles, chocolate "
+    "runs molten, brioche stays pillowy, salt sparks last."
 )
 
 
