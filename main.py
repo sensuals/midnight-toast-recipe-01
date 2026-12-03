@@ -1,17 +1,18 @@
 import os
 
 # One slice of brioche plus exactly four numbered pantry staples.
+# Cookie-crust technique: butter-sugar paste fried onto the bread.
 ENTRY = (
-    "Midnight Brown-Butter Cookie Toast. One thick slice of brioche. "
-    "Pantry staples (4): 1) 1 tbsp butter, 2) 2 tsp brown sugar, "
+    "Midnight Cookie-Crust Toast. One thick slice of brioche. "
+    "Pantry staples (4): 1) 1 tbsp soft butter, 2) 2 tsp brown sugar, "
     "3) 1 tbsp dark chocolate chips, 4) a pinch of flaky salt. "
-    "Toast the brioche golden, crisp at the edges, soft inside; "
-    "rest 20 seconds. Melt the butter in a pan on low heat until "
-    "foaming and nutty, stir in the sugar, and bubble 1 minute "
-    "until amber and toffee-scented. Spoon edge to edge over the "
-    "toast, scatter the chips and salt at once, and rest 1 minute. "
-    "Eat at once: glassy brown-butter shell crackles, chocolate "
-    "runs molten, brioche stays pillowy, salt sparks last."
+    "Mash butter and sugar into a thick paste; spread edge to edge. "
+    "Fry paste-side down in a dry pan on low heat for 2 minutes, "
+    "pressing gently, until deep amber and nutty; if it smells "
+    "smoky, lift the pan 10 seconds. Flip 20 seconds, scatter chips "
+    "and salt on the hot crust, rest 1 minute. Four minutes, one "
+    "pan: the shell shatters, chips melt into dark pockets, "
+    "brioche stays pillowy, salt sparks last."
 )
 
 
